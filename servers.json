@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 3,
   "updated": "03/12/2026",
   "generator": "Nebula Partner",
   "selector_mode": "single",
@@ -7,7 +7,7 @@
   "servers": [
     {
       "id": "jitterx-colombia-1",
-      "name": "JitterX Colombia 🇨🇴",
+      "name": "Colombia 🇨🇴",
       "country": "CO",
       "flag": "🇨🇴",
       "description": "Colombia",
@@ -22,7 +22,7 @@
     },
     {
       "id": "jitterx-nicaragua-2",
-      "name": "JitterX Nicaragua 🇳🇮",
+      "name": "Nicaragua 🇳🇮",
       "country": "NI",
       "flag": "🇳🇮",
       "description": "Nicaragua",
@@ -37,7 +37,7 @@
     },
     {
       "id": "jitterx-honduras-3",
-      "name": "JitterX Honduras 🇭🇳",
+      "name": "Honduras 🇭🇳",
       "country": "HN",
       "flag": "🇭🇳",
       "description": "Honduras",
@@ -52,7 +52,7 @@
     },
     {
       "id": "jitterx-ecuador-4",
-      "name": "JitterX Ecuador 🇪🇨",
+      "name": "Ecuador 🇪🇨",
       "country": "EC",
       "flag": "🇪🇨",
       "description": "Ecuador",
@@ -67,7 +67,7 @@
     },
     {
       "id": "jitterx-per-5",
-      "name": "JitterX Perú 🇵🇪",
+      "name": "Perú 🇵🇪",
       "country": "PE",
       "flag": "🇵🇪",
       "description": "Perú",
@@ -82,7 +82,7 @@
     },
     {
       "id": "jitterx-costa-rica-6",
-      "name": "JitterX Costa Rica 🇨🇷",
+      "name": "Costa Rica 🇨🇷",
       "country": "CR",
       "flag": "🇨🇷",
       "description": "Costa Rica",
@@ -97,7 +97,7 @@
     },
     {
       "id": "jitterx-rep-blica-dominicana-7",
-      "name": "JitterX República Dominicana 🇩🇴",
+      "name": "República Dominicana 🇩🇴",
       "country": "DO",
       "flag": "🇩🇴",
       "description": "República Dominicana",
@@ -112,7 +112,7 @@
     },
     {
       "id": "jitterx-el-salvador-8",
-      "name": "JitterX El Salvador 🇸🇻",
+      "name": "El Salvador 🇸🇻",
       "country": "SV",
       "flag": "🇸🇻",
       "description": "El Salvador",
@@ -127,7 +127,7 @@
     },
     {
       "id": "jitterx-guatemala-9",
-      "name": "JitterX Guatemala 🇬🇹",
+      "name": "Guatemala 🇬🇹",
       "country": "GT",
       "flag": "🇬🇹",
       "description": "Guatemala",
@@ -155,7 +155,7 @@
     },
     {
       "id": "jitterx-paraguay-11",
-      "name": "JitterX Paraguay 🇵🇾",
+      "name": "Paraguay 🇵🇾",
       "country": "PY",
       "flag": "🇵🇾",
       "description": "Paraguay",
@@ -170,7 +170,7 @@
     },
     {
       "id": "jitterx-m-xico-12",
-      "name": "JitterX México 🇲🇽",
+      "name": "México 🇲🇽",
       "country": "MX",
       "flag": "🇲🇽",
       "description": "México",
@@ -185,7 +185,7 @@
     },
     {
       "id": "jitterx-bolivia-13",
-      "name": "JitterX Bolivia 🇧🇴",
+      "name": "Bolivia 🇧🇴",
       "country": "BO",
       "flag": "🇧🇴",
       "description": "Bolivia",
@@ -200,7 +200,7 @@
     },
     {
       "id": "jitterx-chile-14",
-      "name": "JitterX Chile 🇨🇱",
+      "name": "Chile 🇨🇱",
       "country": "CL",
       "flag": "🇨🇱",
       "description": "Chile",
