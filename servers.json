@@ -177,7 +177,7 @@
       "name": "Argentina",
       "servers": [
         {
-          "name": "Personal Sin Dat 🇦🇷",
+          "name": "Personal Sin Datos 🇦🇷",
           "host": "emailmarketing.personal.com.ar",
           "protocol": "ssh-proxy",
           "connection_type": "ssh-proxy",
