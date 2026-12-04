@@ -1,272 +1,217 @@
 {
+  "version": 1,
+  "updated": "03/12/2026",
+  "generator": "Nebula Partner",
   "selector_mode": "single",
   "reward_time_hours": 1,
-  "regions": [
+  "servers": [
     {
-      "name": "Colombia",
-      "servers": [
-        {
-          "name": "JitterX Colombia 🇨🇴",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-colombia-1",
+      "name": "JitterX Colombia 🇨🇴",
+      "country": "CO",
+      "flag": "🇨🇴",
+      "description": "Colombia",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Nicaragua",
-      "servers": [
-        {
-          "name": "JitterX Nicaragua 🇳🇮",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-nicaragua-2",
+      "name": "JitterX Nicaragua 🇳🇮",
+      "country": "NI",
+      "flag": "🇳🇮",
+      "description": "Nicaragua",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Honduras",
-      "servers": [
-        {
-          "name": "JitterX Honduras 🇭🇳",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-honduras-3",
+      "name": "JitterX Honduras 🇭🇳",
+      "country": "HN",
+      "flag": "🇭🇳",
+      "description": "Honduras",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Ecuador",
-      "servers": [
-        {
-          "name": "JitterX Ecuador 🇪🇨",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-ecuador-4",
+      "name": "JitterX Ecuador 🇪🇨",
+      "country": "EC",
+      "flag": "🇪🇨",
+      "description": "Ecuador",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Perú",
-      "servers": [
-        {
-          "name": "JitterX Perú 🇵🇪",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-per-5",
+      "name": "JitterX Perú 🇵🇪",
+      "country": "PE",
+      "flag": "🇵🇪",
+      "description": "Perú",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Costa Rica",
-      "servers": [
-        {
-          "name": "JitterX Costa Rica 🇨🇷",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-costa-rica-6",
+      "name": "JitterX Costa Rica 🇨🇷",
+      "country": "CR",
+      "flag": "🇨🇷",
+      "description": "Costa Rica",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "República Dominicana",
-      "servers": [
-        {
-          "name": "JitterX República Dominicana 🇩🇴",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-rep-blica-dominicana-7",
+      "name": "JitterX República Dominicana 🇩🇴",
+      "country": "DO",
+      "flag": "🇩🇴",
+      "description": "República Dominicana",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "El Salvador",
-      "servers": [
-        {
-          "name": "JitterX El Salvador 🇸🇻",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-el-salvador-8",
+      "name": "JitterX El Salvador 🇸🇻",
+      "country": "SV",
+      "flag": "🇸🇻",
+      "description": "El Salvador",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Guatemala",
-      "servers": [
-        {
-          "name": "JitterX Guatemala 🇬🇹",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-guatemala-9",
+      "name": "JitterX Guatemala 🇬🇹",
+      "country": "GT",
+      "flag": "🇬🇹",
+      "description": "Guatemala",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Argentina",
-      "servers": [
-        {
-          "name": "Personal Sin Datos 🇦🇷",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "personal-sin-dat-10",
+      "name": "Personal Sin Datoos 🇦🇷",
+      "country": "AR",
+      "flag": "🇦🇷",
+      "description": "Argentina",
+      "mode": "payload",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 80,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]"
     },
     {
-      "name": "Paraguay",
-      "servers": [
-        {
-          "name": "JitterX Paraguay 🇵🇾",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-paraguay-11",
+      "name": "JitterX Paraguay 🇵🇾",
+      "country": "PY",
+      "flag": "🇵🇾",
+      "description": "Paraguay",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "México",
-      "servers": [
-        {
-          "name": "JitterX México 🇲🇽",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-m-xico-12",
+      "name": "JitterX México 🇲🇽",
+      "country": "MX",
+      "flag": "🇲🇽",
+      "description": "México",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Bolivia",
-      "servers": [
-        {
-          "name": "JitterX Bolivia 🇧🇴",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-bolivia-13",
+      "name": "JitterX Bolivia 🇧🇴",
+      "country": "BO",
+      "flag": "🇧🇴",
+      "description": "Bolivia",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     },
     {
-      "name": "Chile",
-      "servers": [
-        {
-          "name": "JitterX Chile 🇨🇱",
-          "host": "emailmarketing.personal.com.ar",
-          "protocol": "ssh-proxy",
-          "connection_type": "ssh-proxy",
-          "ssh_port": 22,
-          "ssl_port": 0,
-          "proxy_host": "",
-          "proxy_port": 80,
-          "sni": "",
-          "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
-          "auth_user": "Vpn",
-          "auth_pass": "Vpn"
-        }
-      ]
+      "id": "jitterx-chile-14",
+      "name": "JitterX Chile 🇨🇱",
+      "country": "CL",
+      "flag": "🇨🇱",
+      "description": "Chile",
+      "mode": "http_proxy",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 22,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]",
+      "proxy_host": "emailmarketing.personal.com.ar",
+      "proxy_port": 80
     }
   ]
 }
