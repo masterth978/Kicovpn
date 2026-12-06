@@ -142,6 +142,19 @@
     },
     {
       "id": "personal-sin-dat-10",
+      "name": "Personal Cloudfront🇦🇷",
+      "country": "AR",
+      "flag": "🇦🇷",
+      "description": "Argentina",
+      "mode": "payload",
+      "host": "emailmarketing.personal.com.ar",
+      "port": 80,
+      "username": "Vpn",
+      "password": "Vpn",
+      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]"
+    },
+    {
+      "id": "personal-sin-dat-10",
       "name": "Personal Sin Datoos 🇦🇷",
       "country": "AR",
       "flag": "🇦🇷",
