@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updated": "03/12/2026",
+  "version": 4,
+  "updated": "06/12/2026",
   "generator": "Nebula Partner",
   "selector_mode": "single",
   "reward_time_hours": 1,
@@ -141,7 +141,7 @@
       "proxy_port": 80
     },
     {
-      "id": "personal-sin-dat-10",
+      "id": "personal-sin-dat-11",
       "name": "Personal Cloudfront🇦🇷",
       "country": "AR",
       "flag": "🇦🇷",
