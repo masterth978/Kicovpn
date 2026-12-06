@@ -149,9 +149,9 @@
       "mode": "payload",
       "host": "emailmarketing.personal.com.ar",
       "port": 80,
-      "username": "Vpn",
-      "password": "Vpn",
-      "payload": "PUT / HTTP/1.1[crlf]Host: [host][crlf][crlf][lf][lf][instant_split][lf][lf]X / HTTP/1.1[crlf]Host: [host][lf][lf]GET /jitterxvpn HTTP/1.1[crlf]Host: jrxv.jitterxcloud.dev[lf]Connection: Upgrade[lf]Upgrade: websocket[crlf][crlf]"
+      "username": "speedeaurv",
+      "password": "hnMmer09QbB9",
+      "payload": "MKCOL //  HTTP/1.9[lf]Host: recargas.personal.com.ar[lf]Expect: 100-continue[crlf][crlf][split][crlf][crlf]GET- // HTTP/1.1[crlf]Host: admin-buho.dominio-gratis.shop [crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
     },
     {
       "id": "personal-sin-dat-10",
