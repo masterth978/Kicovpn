@@ -1,0 +1,13 @@
+{
+  "usuarios": [
+    {
+      "usuario": "master",
+      "clave": "D9pTmCfBac",
+      "admin": true
+    },
+    {
+      "usuario": "socio1",
+      "clave": "FUqmCJtYui"
+    }
+  ]
+}
